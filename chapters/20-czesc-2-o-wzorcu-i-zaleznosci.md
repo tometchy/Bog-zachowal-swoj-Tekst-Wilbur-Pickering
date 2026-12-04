@@ -117,7 +117,7 @@ A co z nielicznymi miejscami, w których Koine i Andreas zgadzają się przeciwk
 
 ![](images/stemma-makro-c.png){width=33%}
 
-Przypuszczam, że ostateczny wybór będzie zależał od czynników wykraczających poza wzorzec i zależność. Potrzebujemy jednak wzorca i zależności, aby zbliżyć się do ostatecznego wyboru.
+Przypuszczam, że ostateczny wybór badacza będzie zależał od czynników wykraczających poza wzorzec i zależność. Potrzebujemy jednak wzorca i zależności, aby zbliżyć się do ostatecznego wyboru.
 
 [^colwell-wykluczyc-odczyty-singularne]: „External Evidence and New Testament Criticism” [„Dowody zewnętrzne a krytyka Nowego Testamentu”, przyp. tłum.], *Studies in the History of the Text of the New Testament* [„Studia nad historią tekstu Nowego Testamentu”, przyp. tłum.], red. B.L. Daniels i M.J. Suggs (Salt Lake City: University of Utah Press, 1967), s. 8.
 
